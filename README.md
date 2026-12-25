@@ -61,3 +61,9 @@ python3 server/colab_generate_splat.py --engine sharp --input hero.png --out ./s
 npm run build
 npm run preview
 ```
+
+## 素材来源与合规声明
+
+所有内置演示模型、第三方测试人像（如 `@jackchen1919`）、本地可选私有镜像（`splat-model.deepmint.studio` / `@aipixz`，已 `.gitignore` 不入库）、生成模型（Apple `ml-sharp` 非商用研究许可 / Microsoft `TRELLIS` MIT）与核心开源库的完整来源与许可声明，请见 [`CREDITS.md`](./CREDITS.md)。
+
+> **Apple Machine Learning Research Model is licensed under the Apple Machine Learning Research Model License Agreement.** 如使用 `ml-sharp` 产物，仅限非商用研究与实验用途；如需公开发布或商用，请先按 `CREDITS.md` 第 5 节移除第三方人像及受限衍生资产。

@@ -574,6 +574,25 @@ export default function App() {
                 <span className="caption-en">{currentLook.titleEn}</span>
               </h1>
               <p className="caption-sub">{currentLook.subtitle}</p>
+              {(currentLook.sourceLabel || currentLook.modelEngine) && (
+                <p className="caption-sub" style={{ opacity: 0.62, fontSize: 11, marginTop: 4 }}>
+                  来源：
+                  {currentLook.sourceUrl ? (
+                    <a
+                      href={currentLook.sourceUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      style={{ color: 'inherit', textDecoration: 'underline', textUnderlineOffset: 2 }}
+                    >
+                      {currentLook.sourceLabel || currentLook.sourceUrl}
+                    </a>
+                  ) : (
+                    currentLook.sourceLabel
+                  )}
+                  {currentLook.modelEngine ? ` · ${currentLook.modelEngine}` : ''}
+                  {currentLook.licenseNote ? ` · ${currentLook.licenseNote}` : ''}
+                </p>
+              )}
             </div>
 
             <div className="camera-presets" role="group" aria-label="Camera Presets">

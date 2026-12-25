@@ -590,13 +590,15 @@ def main() -> None:
             "collection": spec["collection"],
             "collectionZh": spec["collectionZh"],
             "mode": spec["mode"],
-            "modelUrl": f"/models/{spec['id']}.ply",
-            "posterUrl": f"/posters/{spec['id']}.jpg",
+            "modelUrl": f"./models/{spec['id']}.ply",
+            "posterUrl": f"./posters/{spec['id']}.jpg",
             "orientation": "y-up",
             "pitchLimits": spec["pitchLimits"],
             "defaultView": spec["defaultView"],
             "presets": spec["presets"],
             "sourceNote": "内置演示雕塑 3DGS（可在右上角「+ 生成/导入」替换为你的 .spz/.sog/.ply）",
+            "sourceLabel": "原创程序化演示（scripts/generate_demo_splats.py）",
+            "licenseNote": "Original procedural demo asset (no third-party model data)",
         })
 
     catalog = {

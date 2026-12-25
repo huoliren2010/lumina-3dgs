@@ -47,6 +47,11 @@ export interface LookItem {
   formatHint?: 'spz' | 'ply' | 'sog' | 'splat';
   /** Optional model metadata badge */
   sourceNote?: string;
+  /** Optional provenance / compliance attribution */
+  sourceLabel?: string;
+  sourceUrl?: string;
+  modelEngine?: string;
+  licenseNote?: string;
 }
 
 export interface CatalogData {
