@@ -1,4 +1,6 @@
-# ATELIER 3DGS — Interactive 3D Fashion Showroom
+# LUMINA 3DGS — Interactive 3D Fashion Showroom
+
+在线演示：[`https://huoliren2010.github.io/lumina-3dgs/`](https://huoliren2010.github.io/lumina-3dgs/)
 
 100% 原创洁净室（clean-room）实现的交互式 **3D Gaussian Splatting（3DGS）时尚展厅**，基于 **React 19 + Vite + TypeScript + PlayCanvas GSplat**，支持 `.spz` / `.sog` / `.ply` / `.splat` 全格式实时渲染、预设机位、双背景主题、操控设置、画廊筛选、PWA 以及**上传人物图片生成新 3DGS / 本地导入**工作流。
 
