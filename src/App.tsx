@@ -175,6 +175,7 @@ export default function App() {
       orientation: currentLook.orientation,
       mode: currentLook.mode,
       pitchLimits: currentLook.pitchLimits,
+      yawLimits: currentLook.yawLimits,
       defaultView: currentLook.defaultView,
       fitSize: currentLook.fitSize,
     });

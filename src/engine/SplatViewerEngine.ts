@@ -184,6 +184,8 @@ export class SplatViewerEngine {
     fov: 28,
   };
   private pitchLimits: [number, number] = [-36, 76];
+  private yawLimits: [number, number] | null = null;
+  private swayDir = 1;
   private viewMode: ViewMode = 'full-3d';
   private autoRotate = true;
   private userDragging = false;
@@ -315,7 +317,9 @@ export class SplatViewerEngine {
   }
 
   setTargetPose(pose: Partial<CameraPose>, instant = false): void {
-    if (typeof pose.yaw === 'number') this.tgtYaw = pose.yaw;
+    if (typeof pose.yaw === 'number') {
+      this.tgtYaw = this.yawLimits ? clamp(pose.yaw, this.yawLimits[0], this.yawLimits[1]) : pose.yaw;
+    }
     if (typeof pose.pitch === 'number') {
       this.tgtPitch = clamp(pose.pitch, this.pitchLimits[0], this.pitchLimits[1]);
     }
@@ -353,6 +357,7 @@ export class SplatViewerEngine {
     orientation?: OrientationMode;
     mode: ViewMode;
     pitchLimits: [number, number];
+    yawLimits?: [number, number];
     defaultView: CameraPose;
     /** If set, re-centre the model on its AABB and scale the largest dimension to this size. */
     fitSize?: number;
@@ -369,6 +374,8 @@ export class SplatViewerEngine {
       options.mode === 'orbit-360'
         ? [Math.max(-22, options.pitchLimits[0]), Math.min(32, options.pitchLimits[1])]
         : [...options.pitchLimits];
+    this.yawLimits = options.yawLimits ? [...options.yawLimits] : null;
+    this.swayDir = 1;
     this.defaultPose = { ...options.defaultView, target: [...options.defaultView.target] };
     this.setTargetPose(this.defaultPose, true);
     this.autoRotateCooldown = 0;
@@ -535,6 +542,17 @@ export class SplatViewerEngine {
     if (this.autoRotate && !this.userDragging && this.activePointers.size === 0) {
       if (this.autoRotateCooldown > 0) {
         this.autoRotateCooldown -= safeDt;
+      } else if (this.yawLimits) {
+        const [minYaw, maxYaw] = this.yawLimits;
+        const swayRate = 6.5; // Smooth pendulum sway within safe frontal arc
+        this.tgtYaw += safeDt * swayRate * this.swayDir;
+        if (this.tgtYaw >= maxYaw) {
+          this.tgtYaw = maxYaw;
+          this.swayDir = -1;
+        } else if (this.tgtYaw <= minYaw) {
+          this.tgtYaw = minYaw;
+          this.swayDir = 1;
+        }
       } else {
         const spinRate = this.viewMode === 'orbit-360' ? 14.0 : 10.5;
         this.tgtYaw += safeDt * spinRate; // Graceful slow gallery spin
@@ -542,7 +560,9 @@ export class SplatViewerEngine {
     }
 
     const damping = 1 - Math.exp(-safeDt * 9.5);
-    this.curYaw = shortestAngleLerp(this.curYaw, this.tgtYaw, damping);
+    this.curYaw = this.yawLimits
+      ? lerp(this.curYaw, this.tgtYaw, damping)
+      : shortestAngleLerp(this.curYaw, this.tgtYaw, damping);
     this.curPitch = lerp(this.curPitch, this.tgtPitch, damping);
     this.curDist = lerp(this.curDist, this.tgtDist, damping);
     this.curFov = lerp(this.curFov, this.tgtFov, damping);
@@ -584,6 +604,9 @@ export class SplatViewerEngine {
   private orbitByPixels(dx: number, dy: number): void {
     const sensitivity = 0.28;
     this.tgtYaw -= dx * sensitivity;
+    if (this.yawLimits) {
+      this.tgtYaw = clamp(this.tgtYaw, this.yawLimits[0], this.yawLimits[1]);
+    }
     this.tgtPitch = clamp(this.tgtPitch + dy * sensitivity, this.pitchLimits[0], this.pitchLimits[1]);
   }
 

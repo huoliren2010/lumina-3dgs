@@ -38,6 +38,8 @@ export interface LookItem {
   /** Optional: re-centre model on its bounding box and scale largest dimension to this size (scene units) */
   fitSize?: number;
   pitchLimits: [number, number];
+  /** Optional horizontal yaw bounds [minDeg, maxDeg] — enables smooth pendulum sway & prevents spinning behind 2.5D single-image splats */
+  yawLimits?: [number, number];
   defaultView: CameraPose;
   presets: CameraPreset[];
   legacyIds?: string[];

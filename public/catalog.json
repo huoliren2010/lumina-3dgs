@@ -120,8 +120,8 @@
       "orientation": "y-up",
       "fitSize": 1.75,
       "pitchLimits": [
-        -20,
-        28
+        -10,
+        12
       ],
       "defaultView": {
         "yaw": 0,
@@ -179,7 +179,11 @@
       "sourceLabel": "@jackchen1919",
       "sourceUrl": "https://x.com/jackchen1919/status/2128116724654301590",
       "modelEngine": "Apple ml-sharp (Kaggle T4)",
-      "licenseNote": "Non-Commercial Research Only (Apple LICENSE_MODEL)"
+      "licenseNote": "Non-Commercial Research Only (Apple LICENSE_MODEL)",
+      "yawLimits": [
+        -20,
+        20
+      ]
     },
     {
       "id": "sc-champagne-slip",
@@ -195,8 +199,8 @@
       "orientation": "y-up",
       "fitSize": 1.75,
       "pitchLimits": [
-        -20,
-        28
+        -10,
+        12
       ],
       "defaultView": {
         "yaw": 0,
@@ -254,7 +258,11 @@
       "sourceLabel": "@jackchen1919",
       "sourceUrl": "https://x.com/jackchen1919/status/2128116724654301590",
       "modelEngine": "Apple ml-sharp (Kaggle T4)",
-      "licenseNote": "Non-Commercial Research Only (Apple LICENSE_MODEL)"
+      "licenseNote": "Non-Commercial Research Only (Apple LICENSE_MODEL)",
+      "yawLimits": [
+        -20,
+        20
+      ]
     },
     {
       "id": "sc-black-knit",
@@ -270,8 +278,8 @@
       "orientation": "y-up",
       "fitSize": 1.75,
       "pitchLimits": [
-        -20,
-        28
+        -10,
+        12
       ],
       "defaultView": {
         "yaw": 0,
@@ -329,7 +337,11 @@
       "sourceLabel": "@jackchen1919",
       "sourceUrl": "https://x.com/jackchen1919/status/2128116724654301590",
       "modelEngine": "Apple ml-sharp (Kaggle T4)",
-      "licenseNote": "Non-Commercial Research Only (Apple LICENSE_MODEL)"
+      "licenseNote": "Non-Commercial Research Only (Apple LICENSE_MODEL)",
+      "yawLimits": [
+        -20,
+        20
+      ]
     },
     {
       "id": "sc-burgundy-slit",
@@ -345,8 +357,8 @@
       "orientation": "y-up",
       "fitSize": 1.75,
       "pitchLimits": [
-        -20,
-        28
+        -10,
+        12
       ],
       "defaultView": {
         "yaw": 0,
@@ -404,7 +416,11 @@
       "sourceLabel": "@jackchen1919",
       "sourceUrl": "https://x.com/jackchen1919/status/2128116724654301590",
       "modelEngine": "Apple ml-sharp (Kaggle T4)",
-      "licenseNote": "Non-Commercial Research Only (Apple LICENSE_MODEL)"
+      "licenseNote": "Non-Commercial Research Only (Apple LICENSE_MODEL)",
+      "yawLimits": [
+        -20,
+        20
+      ]
     },
     {
       "id": "sc-plaid-skirt",
@@ -420,8 +436,8 @@
       "orientation": "y-up",
       "fitSize": 1.75,
       "pitchLimits": [
-        -20,
-        28
+        -10,
+        12
       ],
       "defaultView": {
         "yaw": 0,
@@ -479,7 +495,11 @@
       "sourceLabel": "@jackchen1919",
       "sourceUrl": "https://x.com/jackchen1919/status/2128116724654301590",
       "modelEngine": "Apple ml-sharp (Kaggle T4)",
-      "licenseNote": "Non-Commercial Research Only (Apple LICENSE_MODEL)"
+      "licenseNote": "Non-Commercial Research Only (Apple LICENSE_MODEL)",
+      "yawLimits": [
+        -20,
+        20
+      ]
     },
     {
       "id": "sc-camel-sweater",
@@ -495,8 +515,8 @@
       "orientation": "y-up",
       "fitSize": 1.75,
       "pitchLimits": [
-        -20,
-        28
+        -10,
+        12
       ],
       "defaultView": {
         "yaw": 0,
@@ -554,7 +574,11 @@
       "sourceLabel": "@jackchen1919",
       "sourceUrl": "https://x.com/jackchen1919/status/2128116724654301590",
       "modelEngine": "Apple ml-sharp (Kaggle T4)",
-      "licenseNote": "Non-Commercial Research Only (Apple LICENSE_MODEL)"
+      "licenseNote": "Non-Commercial Research Only (Apple LICENSE_MODEL)",
+      "yawLimits": [
+        -20,
+        20
+      ]
     },
     {
       "id": "sc-noir-leather",
@@ -570,8 +594,8 @@
       "orientation": "y-up",
       "fitSize": 1.75,
       "pitchLimits": [
-        -20,
-        28
+        -10,
+        12
       ],
       "defaultView": {
         "yaw": 0,
@@ -629,7 +653,11 @@
       "sourceLabel": "@jackchen1919",
       "sourceUrl": "https://x.com/jackchen1919/status/2128116724654301590",
       "modelEngine": "Apple ml-sharp (Kaggle T4)",
-      "licenseNote": "Non-Commercial Research Only (Apple LICENSE_MODEL)"
+      "licenseNote": "Non-Commercial Research Only (Apple LICENSE_MODEL)",
+      "yawLimits": [
+        -20,
+        20
+      ]
     },
     {
       "id": "sc-blush-midi",
@@ -645,8 +673,8 @@
       "orientation": "y-up",
       "fitSize": 1.75,
       "pitchLimits": [
-        -20,
-        28
+        -10,
+        12
       ],
       "defaultView": {
         "yaw": 0,
@@ -704,7 +732,11 @@
       "sourceLabel": "@jackchen1919",
       "sourceUrl": "https://x.com/jackchen1919/status/2128116724654301590",
       "modelEngine": "Apple ml-sharp (Kaggle T4)",
-      "licenseNote": "Non-Commercial Research Only (Apple LICENSE_MODEL)"
+      "licenseNote": "Non-Commercial Research Only (Apple LICENSE_MODEL)",
+      "yawLimits": [
+        -20,
+        20
+      ]
     },
     {
       "id": "sc-ivory-crimson",
@@ -720,8 +752,8 @@
       "orientation": "y-up",
       "fitSize": 1.75,
       "pitchLimits": [
-        -20,
-        28
+        -10,
+        12
       ],
       "defaultView": {
         "yaw": 0,
@@ -779,7 +811,11 @@
       "sourceLabel": "@jackchen1919",
       "sourceUrl": "https://x.com/jackchen1919/status/2128116724654301590",
       "modelEngine": "Apple ml-sharp (Kaggle T4)",
-      "licenseNote": "Non-Commercial Research Only (Apple LICENSE_MODEL)"
+      "licenseNote": "Non-Commercial Research Only (Apple LICENSE_MODEL)",
+      "yawLimits": [
+        -20,
+        20
+      ]
     },
     {
       "id": "sc-ivory-coat",
@@ -795,8 +831,8 @@
       "orientation": "y-up",
       "fitSize": 1.75,
       "pitchLimits": [
-        -20,
-        28
+        -10,
+        12
       ],
       "defaultView": {
         "yaw": 0,
@@ -854,7 +890,11 @@
       "sourceLabel": "@jackchen1919",
       "sourceUrl": "https://x.com/jackchen1919/status/2128116724654301590",
       "modelEngine": "Apple ml-sharp (Kaggle T4)",
-      "licenseNote": "Non-Commercial Research Only (Apple LICENSE_MODEL)"
+      "licenseNote": "Non-Commercial Research Only (Apple LICENSE_MODEL)",
+      "yawLimits": [
+        -20,
+        20
+      ]
     },
     {
       "id": "sc-republic-qipao-a",
@@ -870,8 +910,8 @@
       "orientation": "y-up",
       "fitSize": 1.75,
       "pitchLimits": [
-        -20,
-        28
+        -10,
+        12
       ],
       "defaultView": {
         "yaw": 0,
@@ -929,7 +969,11 @@
       "sourceLabel": "@jackchen1919",
       "sourceUrl": "https://x.com/jackchen1919/status/2123347128764522990",
       "modelEngine": "Apple ml-sharp (Kaggle T4)",
-      "licenseNote": "Non-Commercial Research Only (Apple LICENSE_MODEL)"
+      "licenseNote": "Non-Commercial Research Only (Apple LICENSE_MODEL)",
+      "yawLimits": [
+        -20,
+        20
+      ]
     },
     {
       "id": "sc-republic-qipao-b",
@@ -945,8 +989,8 @@
       "orientation": "y-up",
       "fitSize": 1.75,
       "pitchLimits": [
-        -20,
-        28
+        -10,
+        12
       ],
       "defaultView": {
         "yaw": 0,
@@ -1004,7 +1048,11 @@
       "sourceLabel": "@jackchen1919",
       "sourceUrl": "https://x.com/jackchen1919/status/2123347128764522990",
       "modelEngine": "Apple ml-sharp (Kaggle T4)",
-      "licenseNote": "Non-Commercial Research Only (Apple LICENSE_MODEL)"
+      "licenseNote": "Non-Commercial Research Only (Apple LICENSE_MODEL)",
+      "yawLimits": [
+        -20,
+        20
+      ]
     }
   ]
 }
