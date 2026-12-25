@@ -325,7 +325,7 @@ export default function App() {
       <div className={`atelier-app theme-${theme}`}>
         <div className="boot-screen">
           <div className="loader-kicker">3D GAUSSIAN SPLATTING</div>
-          <div className="loader-title">ATELIER 3DGS</div>
+          <div className="loader-title">LUMINA 3DGS</div>
           {catalogError ? (
             <div className="stage-error">
               <p>展厅目录加载失败：{catalogError}</p>

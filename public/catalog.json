@@ -1,177 +1,34 @@
 {
-  "brand": "ATELIER 3DGS",
-  "subtitle": "Interactive 3D Gaussian Splatting Showroom",
-  "season": "DIGITAL ARCHIVE — STUDIO EDITION",
-  "creatorLabel": "",
-  "creatorUrl": "",
+  "brand": "LUMINA 3DGS",
+  "subtitle": "Interactive 3D Gaussian Splatting Fashion Showroom",
+  "season": "DIGITAL ARCHIVE — 3DGS LAB EDITION",
+  "creatorLabel": "GitHub",
+  "creatorUrl": "https://github.com/huoliren2010/lumina-3dgs",
   "looks": [
     {
-      "id": "champagne-silk",
+      "id": "flow360-xianxia01",
       "number": "01",
-      "title": "香槟轻纱",
-      "titleEn": "Champagne Silk & Organza",
-      "subtitle": "香槟真丝斜裁晚礼服 · 半透轻纱披肩",
-      "collection": "Evening",
-      "collectionZh": "晚礼服",
+      "title": "清蔷薇 · 真 360°",
+      "titleEn": "Qing Qiangwei (Flow 360°)",
+      "subtitle": "Flow 1080p 环绕视频 → gsplat v6 真 360° · 88k 高斯点 · 1.32 MB SPZ",
+      "collection": "True 360 Lab",
+      "collectionZh": "真 360° 实测",
       "mode": "full-3d",
-      "modelUrl": "./models/champagne-silk.ply",
-      "posterUrl": "./posters/champagne-silk.jpg",
+      "modelUrl": "./models/flow360-xianxia01.spz",
+      "posterUrl": "./posters/flow360-xianxia01.jpg",
       "orientation": "y-up",
+      "fitSize": 1.75,
       "pitchLimits": [
         -36,
         76
       ],
       "defaultView": {
-        "yaw": 14,
-        "pitch": 5,
-        "distance": 4.25,
-        "target": [
-          0,
-          0.0,
-          0
-        ],
-        "fov": 28
-      },
-      "presets": [
-        {
-          "id": "full",
-          "label": "Full Look",
-          "labelZh": "全景",
-          "yaw": 14,
-          "pitch": 5,
-          "distance": 4.25,
-          "target": [
-            0,
-            0.0,
-            0
-          ]
-        },
-        {
-          "id": "portrait",
-          "label": "Portrait",
-          "labelZh": "近颜",
-          "yaw": -10,
-          "pitch": 5,
-          "distance": 1.65,
-          "target": [
-            0,
-            0.56,
-            0.0
-          ]
-        },
-        {
-          "id": "back",
-          "label": "Back",
-          "labelZh": "背面",
-          "yaw": 176,
-          "pitch": 7,
-          "distance": 4.15,
-          "target": [
-            0,
-            0.0,
-            0
-          ]
-        }
-      ],
-      "sourceNote": "内置演示雕塑 3DGS（可在右上角「+ 生成/导入」替换为你的 .spz/.sog/.ply）",
-      "sourceLabel": "原创程序化演示（scripts/generate_demo_splats.py）",
-      "licenseNote": "Original procedural demo asset (no third-party model data)"
-    },
-    {
-      "id": "emerald-velvet",
-      "number": "02",
-      "title": "墨绿丝绒",
-      "titleEn": "Emerald Velvet Couture",
-      "subtitle": "墨绿丝绒束腰蓬裙 · 鎏金刺绣与象牙蕾丝领",
-      "collection": "Couture",
-      "collectionZh": "高定礼服",
-      "mode": "full-3d",
-      "modelUrl": "./models/emerald-velvet.ply",
-      "posterUrl": "./posters/emerald-velvet.jpg",
-      "orientation": "y-up",
-      "pitchLimits": [
-        -36,
-        76
-      ],
-      "defaultView": {
-        "yaw": -12,
-        "pitch": 5,
-        "distance": 4.35,
-        "target": [
-          0,
-          0.0,
-          0
-        ],
-        "fov": 28
-      },
-      "presets": [
-        {
-          "id": "full",
-          "label": "Full Look",
-          "labelZh": "全景",
-          "yaw": -12,
-          "pitch": 5,
-          "distance": 4.35,
-          "target": [
-            0,
-            0.0,
-            0
-          ]
-        },
-        {
-          "id": "portrait",
-          "label": "Portrait",
-          "labelZh": "近颜",
-          "yaw": 10,
-          "pitch": 6,
-          "distance": 1.65,
-          "target": [
-            0,
-            0.55,
-            0.0
-          ]
-        },
-        {
-          "id": "back",
-          "label": "Back",
-          "labelZh": "背面",
-          "yaw": 182,
-          "pitch": 7,
-          "distance": 4.3,
-          "target": [
-            0,
-            0.0,
-            0
-          ]
-        }
-      ],
-      "sourceNote": "内置演示雕塑 3DGS（可在右上角「+ 生成/导入」替换为你的 .spz/.sog/.ply）",
-      "sourceLabel": "原创程序化演示（scripts/generate_demo_splats.py）",
-      "licenseNote": "Original procedural demo asset (no third-party model data)"
-    },
-    {
-      "id": "celadon-qipao",
-      "number": "03",
-      "title": "浅青花苞旗袍",
-      "titleEn": "Celadon Bubble-Hem Qipao",
-      "subtitle": "新中式花苞裙摆 · 立领盘扣金边与水墨暗纹",
-      "collection": "New Chinese",
-      "collectionZh": "新中式旗袍",
-      "mode": "orbit-360",
-      "modelUrl": "./models/celadon-qipao.ply",
-      "posterUrl": "./posters/celadon-qipao.jpg",
-      "orientation": "y-up",
-      "pitchLimits": [
-        -14,
-        24
-      ],
-      "defaultView": {
-        "yaw": 18,
+        "yaw": 0,
         "pitch": 4,
-        "distance": 4.15,
+        "distance": 4.55,
         "target": [
           0,
-          0.0,
+          -0.07,
           0
         ],
         "fov": 28
@@ -181,12 +38,12 @@
           "id": "full",
           "label": "Full Look",
           "labelZh": "全景",
-          "yaw": 18,
+          "yaw": 0,
           "pitch": 4,
-          "distance": 4.15,
+          "distance": 4.55,
           "target": [
             0,
-            0.0,
+            -0.07,
             0
           ]
         },
@@ -196,11 +53,24 @@
           "labelZh": "近颜",
           "yaw": 0,
           "pitch": 5,
-          "distance": 1.6,
+          "distance": 1.65,
           "target": [
             0,
-            0.56,
-            0.0
+            0.44,
+            0
+          ]
+        },
+        {
+          "id": "side-l",
+          "label": "Left Profile",
+          "labelZh": "左侧",
+          "yaw": 90,
+          "pitch": 4,
+          "distance": 4.55,
+          "target": [
+            0,
+            -0.07,
+            0
           ]
         },
         {
@@ -208,42 +78,58 @@
           "label": "Back",
           "labelZh": "背面",
           "yaw": 180,
-          "pitch": 5,
-          "distance": 4.15,
+          "pitch": 4,
+          "distance": 4.55,
           "target": [
             0,
-            0.0,
+            -0.07,
+            0
+          ]
+        },
+        {
+          "id": "side-r",
+          "label": "Right Profile",
+          "labelZh": "右侧",
+          "yaw": 270,
+          "pitch": 4,
+          "distance": 4.55,
+          "target": [
+            0,
+            -0.07,
             0
           ]
         }
       ],
-      "sourceNote": "内置演示雕塑 3DGS（可在右上角「+ 生成/导入」替换为你的 .spz/.sog/.ply）",
-      "sourceLabel": "原创程序化演示（scripts/generate_demo_splats.py）",
-      "licenseNote": "Original procedural demo asset (no third-party model data)"
+      "sourceNote": "Google Flow 有头浏览器 (0 积分) + Kaggle T4 pycolmap/gsplat 训练（仅本机私有预览，未入库 Public 仓库）",
+      "sourceLabel": "@jackchen1919",
+      "sourceUrl": "https://x.com/jackchen1919/status/2136123433193017671",
+      "modelEngine": "Flow Veo 3.1 Lite + pycolmap + gsplat v6 (Kaggle T4)",
+      "licenseNote": "Non-Commercial Research Demo · Credits in CREDITS.md"
     },
     {
-      "id": "obsidian-coat",
-      "number": "04",
-      "title": "曜黑雕塑大衣",
-      "titleEn": "Obsidian Architectural Coat",
-      "subtitle": "雕塑廓形双排扣大衣裙 · 香槟金滚边与束腰",
-      "collection": "Couture",
-      "collectionZh": "高定礼服",
-      "mode": "full-3d",
-      "modelUrl": "./models/obsidian-coat.ply",
-      "posterUrl": "./posters/obsidian-coat.jpg",
+      "id": "sc-emerald-velvet",
+      "number": "02",
+      "title": "墨绿丝绒长靴",
+      "titleEn": "Emerald Velvet & Boots",
+      "subtitle": "单图空间 3DGS · 260k 前景高斯点 · 3.08 MB SPZ",
+      "collection": "SHARP Lab",
+      "collectionZh": "AI 实测 (SHARP)",
+      "mode": "orbit-360",
+      "modelUrl": "./models/sc-emerald-velvet.spz",
+      "posterUrl": "./posters/sc-emerald-velvet.jpg",
       "orientation": "y-up",
+      "fitSize": 1.75,
       "pitchLimits": [
-        -36,
-        76
+        -20,
+        28
       ],
       "defaultView": {
-        "yaw": -16,
-        "pitch": 5,
-        "distance": 4.25,
+        "yaw": 0,
+        "pitch": 2,
+        "distance": 4.45,
         "target": [
           0,
-          0.0,
+          -0.08,
           0
         ],
         "fov": 28
@@ -253,12 +139,12 @@
           "id": "full",
           "label": "Full Look",
           "labelZh": "全景",
-          "yaw": -16,
-          "pitch": 5,
-          "distance": 4.25,
+          "yaw": 0,
+          "pitch": 2,
+          "distance": 4.45,
           "target": [
             0,
-            0.0,
+            -0.08,
             0
           ]
         },
@@ -266,32 +152,859 @@
           "id": "portrait",
           "label": "Portrait",
           "labelZh": "近颜",
-          "yaw": 14,
-          "pitch": 6,
+          "yaw": -8,
+          "pitch": 4,
           "distance": 1.65,
           "target": [
             0,
-            0.55,
-            0.0
+            0.45,
+            0
           ]
         },
         {
-          "id": "back",
-          "label": "Back",
-          "labelZh": "背面",
-          "yaw": 178,
-          "pitch": 7,
-          "distance": 4.2,
+          "id": "angle",
+          "label": "Angle",
+          "labelZh": "微侧",
+          "yaw": 20,
+          "pitch": 3,
+          "distance": 4.45,
           "target": [
             0,
-            0.0,
+            -0.08,
             0
           ]
         }
       ],
-      "sourceNote": "内置演示雕塑 3DGS（可在右上角「+ 生成/导入」替换为你的 .spz/.sog/.ply）",
-      "sourceLabel": "原创程序化演示（scripts/generate_demo_splats.py）",
-      "licenseNote": "Original procedural demo asset (no third-party model data)"
+      "sourceNote": "Kaggle T4 免费卡生成（仅本机私有预览，未入库 Public 仓库）",
+      "sourceLabel": "@jackchen1919",
+      "sourceUrl": "https://x.com/jackchen1919/status/2128116724654301590",
+      "modelEngine": "Apple ml-sharp (Kaggle T4)",
+      "licenseNote": "Non-Commercial Research Only (Apple LICENSE_MODEL)"
+    },
+    {
+      "id": "sc-champagne-slip",
+      "number": "03",
+      "title": "香槟缎吊带裙",
+      "titleEn": "Champagne Satin Slip",
+      "subtitle": "单图空间 3DGS · 284k 前景高斯点 · 3.45 MB SPZ",
+      "collection": "SHARP Lab",
+      "collectionZh": "AI 实测 (SHARP)",
+      "mode": "orbit-360",
+      "modelUrl": "./models/sc-champagne-slip.spz",
+      "posterUrl": "./posters/sc-champagne-slip.jpg",
+      "orientation": "y-up",
+      "fitSize": 1.75,
+      "pitchLimits": [
+        -20,
+        28
+      ],
+      "defaultView": {
+        "yaw": 0,
+        "pitch": 2,
+        "distance": 4.45,
+        "target": [
+          0,
+          -0.08,
+          0
+        ],
+        "fov": 28
+      },
+      "presets": [
+        {
+          "id": "full",
+          "label": "Full Look",
+          "labelZh": "全景",
+          "yaw": 0,
+          "pitch": 2,
+          "distance": 4.45,
+          "target": [
+            0,
+            -0.08,
+            0
+          ]
+        },
+        {
+          "id": "portrait",
+          "label": "Portrait",
+          "labelZh": "近颜",
+          "yaw": -8,
+          "pitch": 4,
+          "distance": 1.65,
+          "target": [
+            0,
+            0.45,
+            0
+          ]
+        },
+        {
+          "id": "angle",
+          "label": "Angle",
+          "labelZh": "微侧",
+          "yaw": 20,
+          "pitch": 3,
+          "distance": 4.45,
+          "target": [
+            0,
+            -0.08,
+            0
+          ]
+        }
+      ],
+      "sourceNote": "Kaggle T4 免费卡生成（仅本机私有预览，未入库 Public 仓库）",
+      "sourceLabel": "@jackchen1919",
+      "sourceUrl": "https://x.com/jackchen1919/status/2128116724654301590",
+      "modelEngine": "Apple ml-sharp (Kaggle T4)",
+      "licenseNote": "Non-Commercial Research Only (Apple LICENSE_MODEL)"
+    },
+    {
+      "id": "sc-black-knit",
+      "number": "04",
+      "title": "曜黑修身针织",
+      "titleEn": "Obsidian Knit Midi",
+      "subtitle": "单图空间 3DGS · 284k 前景高斯点 · 3.34 MB SPZ",
+      "collection": "SHARP Lab",
+      "collectionZh": "AI 实测 (SHARP)",
+      "mode": "orbit-360",
+      "modelUrl": "./models/sc-black-knit.spz",
+      "posterUrl": "./posters/sc-black-knit.jpg",
+      "orientation": "y-up",
+      "fitSize": 1.75,
+      "pitchLimits": [
+        -20,
+        28
+      ],
+      "defaultView": {
+        "yaw": 0,
+        "pitch": 2,
+        "distance": 4.45,
+        "target": [
+          0,
+          -0.08,
+          0
+        ],
+        "fov": 28
+      },
+      "presets": [
+        {
+          "id": "full",
+          "label": "Full Look",
+          "labelZh": "全景",
+          "yaw": 0,
+          "pitch": 2,
+          "distance": 4.45,
+          "target": [
+            0,
+            -0.08,
+            0
+          ]
+        },
+        {
+          "id": "portrait",
+          "label": "Portrait",
+          "labelZh": "近颜",
+          "yaw": -8,
+          "pitch": 4,
+          "distance": 1.65,
+          "target": [
+            0,
+            0.45,
+            0
+          ]
+        },
+        {
+          "id": "angle",
+          "label": "Angle",
+          "labelZh": "微侧",
+          "yaw": 20,
+          "pitch": 3,
+          "distance": 4.45,
+          "target": [
+            0,
+            -0.08,
+            0
+          ]
+        }
+      ],
+      "sourceNote": "Kaggle T4 免费卡生成（仅本机私有预览，未入库 Public 仓库）",
+      "sourceLabel": "@jackchen1919",
+      "sourceUrl": "https://x.com/jackchen1919/status/2128116724654301590",
+      "modelEngine": "Apple ml-sharp (Kaggle T4)",
+      "licenseNote": "Non-Commercial Research Only (Apple LICENSE_MODEL)"
+    },
+    {
+      "id": "sc-burgundy-slit",
+      "number": "05",
+      "title": "酒红开叉针织",
+      "titleEn": "Burgundy Slit Dress",
+      "subtitle": "单图空间 3DGS · 283k 前景高斯点 · 3.35 MB SPZ",
+      "collection": "SHARP Lab",
+      "collectionZh": "AI 实测 (SHARP)",
+      "mode": "orbit-360",
+      "modelUrl": "./models/sc-burgundy-slit.spz",
+      "posterUrl": "./posters/sc-burgundy-slit.jpg",
+      "orientation": "y-up",
+      "fitSize": 1.75,
+      "pitchLimits": [
+        -20,
+        28
+      ],
+      "defaultView": {
+        "yaw": 0,
+        "pitch": 2,
+        "distance": 4.45,
+        "target": [
+          0,
+          -0.08,
+          0
+        ],
+        "fov": 28
+      },
+      "presets": [
+        {
+          "id": "full",
+          "label": "Full Look",
+          "labelZh": "全景",
+          "yaw": 0,
+          "pitch": 2,
+          "distance": 4.45,
+          "target": [
+            0,
+            -0.08,
+            0
+          ]
+        },
+        {
+          "id": "portrait",
+          "label": "Portrait",
+          "labelZh": "近颜",
+          "yaw": -8,
+          "pitch": 4,
+          "distance": 1.65,
+          "target": [
+            0,
+            0.45,
+            0
+          ]
+        },
+        {
+          "id": "angle",
+          "label": "Angle",
+          "labelZh": "微侧",
+          "yaw": 20,
+          "pitch": 3,
+          "distance": 4.45,
+          "target": [
+            0,
+            -0.08,
+            0
+          ]
+        }
+      ],
+      "sourceNote": "Kaggle T4 免费卡生成（仅本机私有预览，未入库 Public 仓库）",
+      "sourceLabel": "@jackchen1919",
+      "sourceUrl": "https://x.com/jackchen1919/status/2128116724654301590",
+      "modelEngine": "Apple ml-sharp (Kaggle T4)",
+      "licenseNote": "Non-Commercial Research Only (Apple LICENSE_MODEL)"
+    },
+    {
+      "id": "sc-plaid-skirt",
+      "number": "06",
+      "title": "格纹短裙造型",
+      "titleEn": "Plaid Tweed Ensemble",
+      "subtitle": "单图空间 3DGS · 241k 前景高斯点 · 3.03 MB SPZ",
+      "collection": "SHARP Lab",
+      "collectionZh": "AI 实测 (SHARP)",
+      "mode": "orbit-360",
+      "modelUrl": "./models/sc-plaid-skirt.spz",
+      "posterUrl": "./posters/sc-plaid-skirt.jpg",
+      "orientation": "y-up",
+      "fitSize": 1.75,
+      "pitchLimits": [
+        -20,
+        28
+      ],
+      "defaultView": {
+        "yaw": 0,
+        "pitch": 2,
+        "distance": 4.45,
+        "target": [
+          0,
+          -0.08,
+          0
+        ],
+        "fov": 28
+      },
+      "presets": [
+        {
+          "id": "full",
+          "label": "Full Look",
+          "labelZh": "全景",
+          "yaw": 0,
+          "pitch": 2,
+          "distance": 4.45,
+          "target": [
+            0,
+            -0.08,
+            0
+          ]
+        },
+        {
+          "id": "portrait",
+          "label": "Portrait",
+          "labelZh": "近颜",
+          "yaw": -8,
+          "pitch": 4,
+          "distance": 1.65,
+          "target": [
+            0,
+            0.45,
+            0
+          ]
+        },
+        {
+          "id": "angle",
+          "label": "Angle",
+          "labelZh": "微侧",
+          "yaw": 20,
+          "pitch": 3,
+          "distance": 4.45,
+          "target": [
+            0,
+            -0.08,
+            0
+          ]
+        }
+      ],
+      "sourceNote": "Kaggle T4 免费卡生成（仅本机私有预览，未入库 Public 仓库）",
+      "sourceLabel": "@jackchen1919",
+      "sourceUrl": "https://x.com/jackchen1919/status/2128116724654301590",
+      "modelEngine": "Apple ml-sharp (Kaggle T4)",
+      "licenseNote": "Non-Commercial Research Only (Apple LICENSE_MODEL)"
+    },
+    {
+      "id": "sc-camel-sweater",
+      "number": "07",
+      "title": "驼色针织百褶",
+      "titleEn": "Camel Knit & Pleats",
+      "subtitle": "单图空间 3DGS · 303k 前景高斯点 · 3.64 MB SPZ",
+      "collection": "SHARP Lab",
+      "collectionZh": "AI 实测 (SHARP)",
+      "mode": "orbit-360",
+      "modelUrl": "./models/sc-camel-sweater.spz",
+      "posterUrl": "./posters/sc-camel-sweater.jpg",
+      "orientation": "y-up",
+      "fitSize": 1.75,
+      "pitchLimits": [
+        -20,
+        28
+      ],
+      "defaultView": {
+        "yaw": 0,
+        "pitch": 2,
+        "distance": 4.45,
+        "target": [
+          0,
+          -0.08,
+          0
+        ],
+        "fov": 28
+      },
+      "presets": [
+        {
+          "id": "full",
+          "label": "Full Look",
+          "labelZh": "全景",
+          "yaw": 0,
+          "pitch": 2,
+          "distance": 4.45,
+          "target": [
+            0,
+            -0.08,
+            0
+          ]
+        },
+        {
+          "id": "portrait",
+          "label": "Portrait",
+          "labelZh": "近颜",
+          "yaw": -8,
+          "pitch": 4,
+          "distance": 1.65,
+          "target": [
+            0,
+            0.45,
+            0
+          ]
+        },
+        {
+          "id": "angle",
+          "label": "Angle",
+          "labelZh": "微侧",
+          "yaw": 20,
+          "pitch": 3,
+          "distance": 4.45,
+          "target": [
+            0,
+            -0.08,
+            0
+          ]
+        }
+      ],
+      "sourceNote": "Kaggle T4 免费卡生成（仅本机私有预览，未入库 Public 仓库）",
+      "sourceLabel": "@jackchen1919",
+      "sourceUrl": "https://x.com/jackchen1919/status/2128116724654301590",
+      "modelEngine": "Apple ml-sharp (Kaggle T4)",
+      "licenseNote": "Non-Commercial Research Only (Apple LICENSE_MODEL)"
+    },
+    {
+      "id": "sc-noir-leather",
+      "number": "08",
+      "title": "黑皮衣长裤",
+      "titleEn": "Noir Jacket & Trousers",
+      "subtitle": "单图空间 3DGS · 314k 前景高斯点 · 3.65 MB SPZ",
+      "collection": "SHARP Lab",
+      "collectionZh": "AI 实测 (SHARP)",
+      "mode": "orbit-360",
+      "modelUrl": "./models/sc-noir-leather.spz",
+      "posterUrl": "./posters/sc-noir-leather.jpg",
+      "orientation": "y-up",
+      "fitSize": 1.75,
+      "pitchLimits": [
+        -20,
+        28
+      ],
+      "defaultView": {
+        "yaw": 0,
+        "pitch": 2,
+        "distance": 4.45,
+        "target": [
+          0,
+          -0.08,
+          0
+        ],
+        "fov": 28
+      },
+      "presets": [
+        {
+          "id": "full",
+          "label": "Full Look",
+          "labelZh": "全景",
+          "yaw": 0,
+          "pitch": 2,
+          "distance": 4.45,
+          "target": [
+            0,
+            -0.08,
+            0
+          ]
+        },
+        {
+          "id": "portrait",
+          "label": "Portrait",
+          "labelZh": "近颜",
+          "yaw": -8,
+          "pitch": 4,
+          "distance": 1.65,
+          "target": [
+            0,
+            0.45,
+            0
+          ]
+        },
+        {
+          "id": "angle",
+          "label": "Angle",
+          "labelZh": "微侧",
+          "yaw": 20,
+          "pitch": 3,
+          "distance": 4.45,
+          "target": [
+            0,
+            -0.08,
+            0
+          ]
+        }
+      ],
+      "sourceNote": "Kaggle T4 免费卡生成（仅本机私有预览，未入库 Public 仓库）",
+      "sourceLabel": "@jackchen1919",
+      "sourceUrl": "https://x.com/jackchen1919/status/2128116724654301590",
+      "modelEngine": "Apple ml-sharp (Kaggle T4)",
+      "licenseNote": "Non-Commercial Research Only (Apple LICENSE_MODEL)"
+    },
+    {
+      "id": "sc-blush-midi",
+      "number": "09",
+      "title": "裸粉针织连衣裙",
+      "titleEn": "Blush Knit Midi",
+      "subtitle": "单图空间 3DGS · 254k 前景高斯点 · 3.03 MB SPZ",
+      "collection": "SHARP Lab",
+      "collectionZh": "AI 实测 (SHARP)",
+      "mode": "orbit-360",
+      "modelUrl": "./models/sc-blush-midi.spz",
+      "posterUrl": "./posters/sc-blush-midi.jpg",
+      "orientation": "y-up",
+      "fitSize": 1.75,
+      "pitchLimits": [
+        -20,
+        28
+      ],
+      "defaultView": {
+        "yaw": 0,
+        "pitch": 2,
+        "distance": 4.45,
+        "target": [
+          0,
+          -0.08,
+          0
+        ],
+        "fov": 28
+      },
+      "presets": [
+        {
+          "id": "full",
+          "label": "Full Look",
+          "labelZh": "全景",
+          "yaw": 0,
+          "pitch": 2,
+          "distance": 4.45,
+          "target": [
+            0,
+            -0.08,
+            0
+          ]
+        },
+        {
+          "id": "portrait",
+          "label": "Portrait",
+          "labelZh": "近颜",
+          "yaw": -8,
+          "pitch": 4,
+          "distance": 1.65,
+          "target": [
+            0,
+            0.45,
+            0
+          ]
+        },
+        {
+          "id": "angle",
+          "label": "Angle",
+          "labelZh": "微侧",
+          "yaw": 20,
+          "pitch": 3,
+          "distance": 4.45,
+          "target": [
+            0,
+            -0.08,
+            0
+          ]
+        }
+      ],
+      "sourceNote": "Kaggle T4 免费卡生成（仅本机私有预览，未入库 Public 仓库）",
+      "sourceLabel": "@jackchen1919",
+      "sourceUrl": "https://x.com/jackchen1919/status/2128116724654301590",
+      "modelEngine": "Apple ml-sharp (Kaggle T4)",
+      "licenseNote": "Non-Commercial Research Only (Apple LICENSE_MODEL)"
+    },
+    {
+      "id": "sc-ivory-crimson",
+      "number": "10",
+      "title": "白针织红裙",
+      "titleEn": "Ivory Top & Crimson Skirt",
+      "subtitle": "单图空间 3DGS · 289k 前景高斯点 · 3.45 MB SPZ",
+      "collection": "SHARP Lab",
+      "collectionZh": "AI 实测 (SHARP)",
+      "mode": "orbit-360",
+      "modelUrl": "./models/sc-ivory-crimson.spz",
+      "posterUrl": "./posters/sc-ivory-crimson.jpg",
+      "orientation": "y-up",
+      "fitSize": 1.75,
+      "pitchLimits": [
+        -20,
+        28
+      ],
+      "defaultView": {
+        "yaw": 0,
+        "pitch": 2,
+        "distance": 4.45,
+        "target": [
+          0,
+          -0.08,
+          0
+        ],
+        "fov": 28
+      },
+      "presets": [
+        {
+          "id": "full",
+          "label": "Full Look",
+          "labelZh": "全景",
+          "yaw": 0,
+          "pitch": 2,
+          "distance": 4.45,
+          "target": [
+            0,
+            -0.08,
+            0
+          ]
+        },
+        {
+          "id": "portrait",
+          "label": "Portrait",
+          "labelZh": "近颜",
+          "yaw": -8,
+          "pitch": 4,
+          "distance": 1.65,
+          "target": [
+            0,
+            0.45,
+            0
+          ]
+        },
+        {
+          "id": "angle",
+          "label": "Angle",
+          "labelZh": "微侧",
+          "yaw": 20,
+          "pitch": 3,
+          "distance": 4.45,
+          "target": [
+            0,
+            -0.08,
+            0
+          ]
+        }
+      ],
+      "sourceNote": "Kaggle T4 免费卡生成（仅本机私有预览，未入库 Public 仓库）",
+      "sourceLabel": "@jackchen1919",
+      "sourceUrl": "https://x.com/jackchen1919/status/2128116724654301590",
+      "modelEngine": "Apple ml-sharp (Kaggle T4)",
+      "licenseNote": "Non-Commercial Research Only (Apple LICENSE_MODEL)"
+    },
+    {
+      "id": "sc-ivory-coat",
+      "number": "11",
+      "title": "象牙白大衣",
+      "titleEn": "Ivory Winter Coat",
+      "subtitle": "单图空间 3DGS · 378k 前景高斯点 · 4.4 MB SPZ",
+      "collection": "SHARP Lab",
+      "collectionZh": "AI 实测 (SHARP)",
+      "mode": "orbit-360",
+      "modelUrl": "./models/sc-ivory-coat.spz",
+      "posterUrl": "./posters/sc-ivory-coat.jpg",
+      "orientation": "y-up",
+      "fitSize": 1.75,
+      "pitchLimits": [
+        -20,
+        28
+      ],
+      "defaultView": {
+        "yaw": 0,
+        "pitch": 2,
+        "distance": 4.45,
+        "target": [
+          0,
+          -0.08,
+          0
+        ],
+        "fov": 28
+      },
+      "presets": [
+        {
+          "id": "full",
+          "label": "Full Look",
+          "labelZh": "全景",
+          "yaw": 0,
+          "pitch": 2,
+          "distance": 4.45,
+          "target": [
+            0,
+            -0.08,
+            0
+          ]
+        },
+        {
+          "id": "portrait",
+          "label": "Portrait",
+          "labelZh": "近颜",
+          "yaw": -8,
+          "pitch": 4,
+          "distance": 1.65,
+          "target": [
+            0,
+            0.45,
+            0
+          ]
+        },
+        {
+          "id": "angle",
+          "label": "Angle",
+          "labelZh": "微侧",
+          "yaw": 20,
+          "pitch": 3,
+          "distance": 4.45,
+          "target": [
+            0,
+            -0.08,
+            0
+          ]
+        }
+      ],
+      "sourceNote": "Kaggle T4 免费卡生成（仅本机私有预览，未入库 Public 仓库）",
+      "sourceLabel": "@jackchen1919",
+      "sourceUrl": "https://x.com/jackchen1919/status/2128116724654301590",
+      "modelEngine": "Apple ml-sharp (Kaggle T4)",
+      "licenseNote": "Non-Commercial Research Only (Apple LICENSE_MODEL)"
+    },
+    {
+      "id": "sc-republic-qipao-a",
+      "number": "12",
+      "title": "民国墨绿旗袍·一",
+      "titleEn": "Republic Emerald Qipao I",
+      "subtitle": "单图空间 3DGS · 306k 前景高斯点 · 3.71 MB SPZ",
+      "collection": "SHARP Lab",
+      "collectionZh": "AI 实测 (SHARP)",
+      "mode": "orbit-360",
+      "modelUrl": "./models/sc-republic-qipao-a.spz",
+      "posterUrl": "./posters/sc-republic-qipao-a.jpg",
+      "orientation": "y-up",
+      "fitSize": 1.75,
+      "pitchLimits": [
+        -20,
+        28
+      ],
+      "defaultView": {
+        "yaw": 0,
+        "pitch": 2,
+        "distance": 4.45,
+        "target": [
+          0,
+          -0.08,
+          0
+        ],
+        "fov": 28
+      },
+      "presets": [
+        {
+          "id": "full",
+          "label": "Full Look",
+          "labelZh": "全景",
+          "yaw": 0,
+          "pitch": 2,
+          "distance": 4.45,
+          "target": [
+            0,
+            -0.08,
+            0
+          ]
+        },
+        {
+          "id": "portrait",
+          "label": "Portrait",
+          "labelZh": "近颜",
+          "yaw": -8,
+          "pitch": 4,
+          "distance": 1.65,
+          "target": [
+            0,
+            0.45,
+            0
+          ]
+        },
+        {
+          "id": "angle",
+          "label": "Angle",
+          "labelZh": "微侧",
+          "yaw": 20,
+          "pitch": 3,
+          "distance": 4.45,
+          "target": [
+            0,
+            -0.08,
+            0
+          ]
+        }
+      ],
+      "sourceNote": "Kaggle T4 免费卡生成（仅本机私有预览，未入库 Public 仓库）",
+      "sourceLabel": "@jackchen1919",
+      "sourceUrl": "https://x.com/jackchen1919/status/2123347128764522990",
+      "modelEngine": "Apple ml-sharp (Kaggle T4)",
+      "licenseNote": "Non-Commercial Research Only (Apple LICENSE_MODEL)"
+    },
+    {
+      "id": "sc-republic-qipao-b",
+      "number": "13",
+      "title": "民国墨绿旗袍·二",
+      "titleEn": "Republic Emerald Qipao II",
+      "subtitle": "单图空间 3DGS · 267k 前景高斯点 · 3.19 MB SPZ",
+      "collection": "SHARP Lab",
+      "collectionZh": "AI 实测 (SHARP)",
+      "mode": "orbit-360",
+      "modelUrl": "./models/sc-republic-qipao-b.spz",
+      "posterUrl": "./posters/sc-republic-qipao-b.jpg",
+      "orientation": "y-up",
+      "fitSize": 1.75,
+      "pitchLimits": [
+        -20,
+        28
+      ],
+      "defaultView": {
+        "yaw": 0,
+        "pitch": 2,
+        "distance": 4.45,
+        "target": [
+          0,
+          -0.08,
+          0
+        ],
+        "fov": 28
+      },
+      "presets": [
+        {
+          "id": "full",
+          "label": "Full Look",
+          "labelZh": "全景",
+          "yaw": 0,
+          "pitch": 2,
+          "distance": 4.45,
+          "target": [
+            0,
+            -0.08,
+            0
+          ]
+        },
+        {
+          "id": "portrait",
+          "label": "Portrait",
+          "labelZh": "近颜",
+          "yaw": -8,
+          "pitch": 4,
+          "distance": 1.65,
+          "target": [
+            0,
+            0.45,
+            0
+          ]
+        },
+        {
+          "id": "angle",
+          "label": "Angle",
+          "labelZh": "微侧",
+          "yaw": 20,
+          "pitch": 3,
+          "distance": 4.45,
+          "target": [
+            0,
+            -0.08,
+            0
+          ]
+        }
+      ],
+      "sourceNote": "Kaggle T4 免费卡生成（仅本机私有预览，未入库 Public 仓库）",
+      "sourceLabel": "@jackchen1919",
+      "sourceUrl": "https://x.com/jackchen1919/status/2123347128764522990",
+      "modelEngine": "Apple ml-sharp (Kaggle T4)",
+      "licenseNote": "Non-Commercial Research Only (Apple LICENSE_MODEL)"
     }
   ]
 }
