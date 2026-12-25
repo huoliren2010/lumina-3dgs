@@ -1,0 +1,10 @@
+node_modules/
+dist/
+server/work/
+server/generated/
+__pycache__/
+*.pyc
+.DS_Store
+public/mirror/
+public/catalog.local.json
+.env*

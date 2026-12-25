@@ -1,0 +1,289 @@
+{
+  "brand": "ATELIER 3DGS",
+  "subtitle": "Interactive 3D Gaussian Splatting Showroom",
+  "season": "DIGITAL ARCHIVE — STUDIO EDITION",
+  "creatorLabel": "",
+  "creatorUrl": "",
+  "looks": [
+    {
+      "id": "champagne-silk",
+      "number": "01",
+      "title": "香槟轻纱",
+      "titleEn": "Champagne Silk & Organza",
+      "subtitle": "香槟真丝斜裁晚礼服 · 半透轻纱披肩",
+      "collection": "Evening",
+      "collectionZh": "晚礼服",
+      "mode": "full-3d",
+      "modelUrl": "./models/champagne-silk.ply",
+      "posterUrl": "./posters/champagne-silk.jpg",
+      "orientation": "y-up",
+      "pitchLimits": [
+        -36,
+        76
+      ],
+      "defaultView": {
+        "yaw": 14,
+        "pitch": 5,
+        "distance": 4.25,
+        "target": [
+          0,
+          0.0,
+          0
+        ],
+        "fov": 28
+      },
+      "presets": [
+        {
+          "id": "full",
+          "label": "Full Look",
+          "labelZh": "全景",
+          "yaw": 14,
+          "pitch": 5,
+          "distance": 4.25,
+          "target": [
+            0,
+            0.0,
+            0
+          ]
+        },
+        {
+          "id": "portrait",
+          "label": "Portrait",
+          "labelZh": "近颜",
+          "yaw": -10,
+          "pitch": 5,
+          "distance": 1.65,
+          "target": [
+            0,
+            0.56,
+            0.0
+          ]
+        },
+        {
+          "id": "back",
+          "label": "Back",
+          "labelZh": "背面",
+          "yaw": 176,
+          "pitch": 7,
+          "distance": 4.15,
+          "target": [
+            0,
+            0.0,
+            0
+          ]
+        }
+      ],
+      "sourceNote": "内置演示雕塑 3DGS（可在右上角「+ 生成/导入」替换为你的 .spz/.sog/.ply）"
+    },
+    {
+      "id": "emerald-velvet",
+      "number": "02",
+      "title": "墨绿丝绒",
+      "titleEn": "Emerald Velvet Couture",
+      "subtitle": "墨绿丝绒束腰蓬裙 · 鎏金刺绣与象牙蕾丝领",
+      "collection": "Couture",
+      "collectionZh": "高定礼服",
+      "mode": "full-3d",
+      "modelUrl": "./models/emerald-velvet.ply",
+      "posterUrl": "./posters/emerald-velvet.jpg",
+      "orientation": "y-up",
+      "pitchLimits": [
+        -36,
+        76
+      ],
+      "defaultView": {
+        "yaw": -12,
+        "pitch": 5,
+        "distance": 4.35,
+        "target": [
+          0,
+          0.0,
+          0
+        ],
+        "fov": 28
+      },
+      "presets": [
+        {
+          "id": "full",
+          "label": "Full Look",
+          "labelZh": "全景",
+          "yaw": -12,
+          "pitch": 5,
+          "distance": 4.35,
+          "target": [
+            0,
+            0.0,
+            0
+          ]
+        },
+        {
+          "id": "portrait",
+          "label": "Portrait",
+          "labelZh": "近颜",
+          "yaw": 10,
+          "pitch": 6,
+          "distance": 1.65,
+          "target": [
+            0,
+            0.55,
+            0.0
+          ]
+        },
+        {
+          "id": "back",
+          "label": "Back",
+          "labelZh": "背面",
+          "yaw": 182,
+          "pitch": 7,
+          "distance": 4.3,
+          "target": [
+            0,
+            0.0,
+            0
+          ]
+        }
+      ],
+      "sourceNote": "内置演示雕塑 3DGS（可在右上角「+ 生成/导入」替换为你的 .spz/.sog/.ply）"
+    },
+    {
+      "id": "celadon-qipao",
+      "number": "03",
+      "title": "浅青花苞旗袍",
+      "titleEn": "Celadon Bubble-Hem Qipao",
+      "subtitle": "新中式花苞裙摆 · 立领盘扣金边与水墨暗纹",
+      "collection": "New Chinese",
+      "collectionZh": "新中式旗袍",
+      "mode": "orbit-360",
+      "modelUrl": "./models/celadon-qipao.ply",
+      "posterUrl": "./posters/celadon-qipao.jpg",
+      "orientation": "y-up",
+      "pitchLimits": [
+        -14,
+        24
+      ],
+      "defaultView": {
+        "yaw": 18,
+        "pitch": 4,
+        "distance": 4.15,
+        "target": [
+          0,
+          0.0,
+          0
+        ],
+        "fov": 28
+      },
+      "presets": [
+        {
+          "id": "full",
+          "label": "Full Look",
+          "labelZh": "全景",
+          "yaw": 18,
+          "pitch": 4,
+          "distance": 4.15,
+          "target": [
+            0,
+            0.0,
+            0
+          ]
+        },
+        {
+          "id": "portrait",
+          "label": "Portrait",
+          "labelZh": "近颜",
+          "yaw": 0,
+          "pitch": 5,
+          "distance": 1.6,
+          "target": [
+            0,
+            0.56,
+            0.0
+          ]
+        },
+        {
+          "id": "back",
+          "label": "Back",
+          "labelZh": "背面",
+          "yaw": 180,
+          "pitch": 5,
+          "distance": 4.15,
+          "target": [
+            0,
+            0.0,
+            0
+          ]
+        }
+      ],
+      "sourceNote": "内置演示雕塑 3DGS（可在右上角「+ 生成/导入」替换为你的 .spz/.sog/.ply）"
+    },
+    {
+      "id": "obsidian-coat",
+      "number": "04",
+      "title": "曜黑雕塑大衣",
+      "titleEn": "Obsidian Architectural Coat",
+      "subtitle": "雕塑廓形双排扣大衣裙 · 香槟金滚边与束腰",
+      "collection": "Couture",
+      "collectionZh": "高定礼服",
+      "mode": "full-3d",
+      "modelUrl": "./models/obsidian-coat.ply",
+      "posterUrl": "./posters/obsidian-coat.jpg",
+      "orientation": "y-up",
+      "pitchLimits": [
+        -36,
+        76
+      ],
+      "defaultView": {
+        "yaw": -16,
+        "pitch": 5,
+        "distance": 4.25,
+        "target": [
+          0,
+          0.0,
+          0
+        ],
+        "fov": 28
+      },
+      "presets": [
+        {
+          "id": "full",
+          "label": "Full Look",
+          "labelZh": "全景",
+          "yaw": -16,
+          "pitch": 5,
+          "distance": 4.25,
+          "target": [
+            0,
+            0.0,
+            0
+          ]
+        },
+        {
+          "id": "portrait",
+          "label": "Portrait",
+          "labelZh": "近颜",
+          "yaw": 14,
+          "pitch": 6,
+          "distance": 1.65,
+          "target": [
+            0,
+            0.55,
+            0.0
+          ]
+        },
+        {
+          "id": "back",
+          "label": "Back",
+          "labelZh": "背面",
+          "yaw": 178,
+          "pitch": 7,
+          "distance": 4.2,
+          "target": [
+            0,
+            0.0,
+            0
+          ]
+        }
+      ],
+      "sourceNote": "内置演示雕塑 3DGS（可在右上角「+ 生成/导入」替换为你的 .spz/.sog/.ply）"
+    }
+  ]
+}
